@@ -203,6 +203,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill) - AI-powered video, audio & podcast summarization
 
 ### Design UX
+- [art-director](https://github.com/kianp01/art-director) - Has Claude commit to a concept, type and palette before it codes a website, then scans the HTML and CSS for AI-design tells. Install with `/plugin marketplace add kianp01/art-director`.
 - [brand-guardian](./plugins/brand-guardian)
 - [joker](./plugins/joker)
 - [journey-mapper](./plugins/journey-mapper)
